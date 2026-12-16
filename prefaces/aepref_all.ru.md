@@ -6,13 +6,13 @@ Per-page files: `aeprefNN.ru.md`. Index: [README.md](https://github.com/gasyoun/
 
 ## Contents
 
-- [Страница 01 — Title Page (vol. 1)](#страница-01-title-page-vol-1)
-- [Страница 02 — Publisher’s Preface to the Third Edition (vol. 1)](#страница-02-publishers-preface-to-the-third-edition-vol-1)
-- [Страница 03 — PREFACE TO THE FIRST EDITION (vol. 1)](#страница-03-preface-to-the-first-edition-vol-1)
-- [Страница 04 — PUBLISHER’S PREFACE TO THE SECOND EDITION (vol. 1)](#страница-04-publishers-preface-to-the-second-edition-vol-1)
-- [Страница 05 — DIRECTIONS TO THE STUDENT (vol. 1)](#страница-05-directions-to-the-student-vol-1)
-- [Страница 06 — ABBREVIATIONS Of Grammatical Terms &c. (vol. 1)](#страница-06-abbreviations-of-grammatical-terms-c-vol-1)
-- [Страница 07 — Abbreviations of the Names of Works (vol. 1)](#страница-07-abbreviations-of-the-names-of-works-vol-1)
+- [Страница 01 — Title Page (vol. 1)](#страница-01--title-page-vol-1)
+- [Страница 02 — Publisher’s Preface to the Third Edition (vol. 1)](#страница-02--publishers-preface-to-the-third-edition-vol-1)
+- [Страница 03 — PREFACE TO THE FIRST EDITION (vol. 1)](#страница-03--preface-to-the-first-edition-vol-1)
+- [Страница 04 — PUBLISHER’S PREFACE TO THE SECOND EDITION (vol. 1)](#страница-04--publishers-preface-to-the-second-edition-vol-1)
+- [Страница 05 — DIRECTIONS TO THE STUDENT (vol. 1)](#страница-05--directions-to-the-student-vol-1)
+- [Страница 06 — ABBREVIATIONS Of Grammatical Terms &c. (vol. 1)](#страница-06--abbreviations-of-grammatical-terms-c-vol-1)
+- [Страница 07 — Abbreviations of the Names of Works (vol. 1)](#страница-07--abbreviations-of-the-names-of-works-vol-1)
 
 ---
 
