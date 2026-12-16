@@ -6,13 +6,13 @@ Per-page files: `aeprefNN.md`. Index: [README.md](https://github.com/gasyoun/pre
 
 ## Contents
 
-- [Page 01 — Title Page (vol. 1)](#page-01-title-page-vol-1)
-- [Page 02 — Publisher’s Preface to the Third Edition (vol. 1)](#page-02-publishers-preface-to-the-third-edition-vol-1)
-- [Page 03 — PREFACE TO THE FIRST EDITION (vol. 1)](#page-03-preface-to-the-first-edition-vol-1)
-- [Page 04 — PUBLISHER’S PREFACE TO THE SECOND EDITION (vol. 1)](#page-04-publishers-preface-to-the-second-edition-vol-1)
-- [Page 05 — DIRECTIONS TO THE STUDENT (vol. 1)](#page-05-directions-to-the-student-vol-1)
-- [Page 06 — ABBREVIATIONS Of Grammatical Terms &c. (vol. 1)](#page-06-abbreviations-of-grammatical-terms-c-vol-1)
-- [Page 07 — Abbreviations of the Names of Works (vol. 1)](#page-07-abbreviations-of-the-names-of-works-vol-1)
+- [Page 01 — Title Page (vol. 1)](#page-01--title-page-vol-1)
+- [Page 02 — Publisher’s Preface to the Third Edition (vol. 1)](#page-02--publishers-preface-to-the-third-edition-vol-1)
+- [Page 03 — PREFACE TO THE FIRST EDITION (vol. 1)](#page-03--preface-to-the-first-edition-vol-1)
+- [Page 04 — PUBLISHER’S PREFACE TO THE SECOND EDITION (vol. 1)](#page-04--publishers-preface-to-the-second-edition-vol-1)
+- [Page 05 — DIRECTIONS TO THE STUDENT (vol. 1)](#page-05--directions-to-the-student-vol-1)
+- [Page 06 — ABBREVIATIONS Of Grammatical Terms &c. (vol. 1)](#page-06--abbreviations-of-grammatical-terms-c-vol-1)
+- [Page 07 — Abbreviations of the Names of Works (vol. 1)](#page-07--abbreviations-of-the-names-of-works-vol-1)
 
 ---
 
